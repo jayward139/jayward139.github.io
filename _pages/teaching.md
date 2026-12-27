@@ -15,7 +15,7 @@ I emphasize active learning, accessibility in instruction, media literacy, and c
 ## Teaching Experience
 
 ### University of California Center Sacramento  
-**Graduate Teaching Assistant** (Summer 2025)
+**Graduate Teaching Assistant** (2025–present)
 
 *POL 195, POL 196E*
 
@@ -49,7 +49,7 @@ Supported delivery and lectured on:
 
 ## Guest Lectures Delivered:
 
-- Dr. Jordan Kujala | Writing a Literature Review for CA Policy Research | Summer 2025 (UCCS) |
+- Dr. Jordan Kujala | Writing a Literature Review for CA Policy Research | Quarterly since Summer 2025 (UCCS) |
 - Dr. Robert Castro | 2021 CA Recall Election; Party Systems & Campaigning | Fall 2021; Spring 2022 (CSUF) |
 - Dr. Brian Lovato | Policy Diffusion during the Civil Rights Movement | Fall 2021 (CSUF) |
 - Dr. Meriem Doucette | Party History & Electoral Systems | Fall 2022 (CSUF) |

@@ -14,7 +14,7 @@ I am a **Ph.D. candidate in Political Science at the [University of California, 
 
 I also serve in an elected position in student government as the **[External Vice President](https://gsa.ucdavis.edu/leadership#:~:text=Jalen%20Ward)** for the UC Davis Graduate Student Association, where I lead state and federal policy advocacy delegations to Sacramento and Washington D.C., liaise with external stakeholders on behalf of the GSA, and run the **[GSA Legislative Affairs Newsletter](https://gsa.ucdavis.edu/news/gsa-legislative-affairs-newsletter-marchapril-2025-edition)**. I also represent graduate students at the campus and systemwide level through service on:
 
-- [UC Graduate and Professional Student Council](https://www.ucgpc501c3.org) Basic Needs Committee Chair and Public Engagement Committee Co-Chair
+- [UC Graduate and Professional Student Council](https://www.ucgpc501c3.org) Basic Needs Committee Co-Chair and Public Engagement and Campus Partnerships Committee Co-Chair
 - [UC Academic Senate Coordinating Committee on Graduate Affairs (CCGA)](https://senate.universityofcalifornia.edu/committees/ccga/index.html)
 - [UC Davis Academic Senate Academic Planning and Development Subcommittee (APD)](https://academicsenate.ucdavis.edu/committees/graduate-council/apd)
 - UC Office of the President Academic Planning Council (APC) AY 2024-2025
