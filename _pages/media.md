@@ -23,7 +23,7 @@ My good friend and peer Benjamin Soto and I made front page news in California S
 **[Campus event emphasizes importance of local politics](https://dailytitan.com/news/campus/campus-event-emphasizes-importance-of-local-politics/article_ac3727de-5e32-11ed-a701-db39fa415886.html)**
 ===
 
-I worked with **Associate Porfessor [Dr. Scott Spitzer](https://hss.fullerton.edu/paj/contact_us/faculty/s_spitzer.aspx)** to put on this event at CSU Fullerton just before the 2022 Midterms. 
+I worked with **Associate Professor [Dr. Scott Spitzer](https://hss.fullerton.edu/paj/contact_us/faculty/s_spitzer.aspx)** to put on this event at CSU Fullerton just before the 2022 Midterms. 
 
 “All Politics Is Local” event was co-sponsored and hosted by Pi Sigma Alpha – Epsilon-Eta. The Speaker series event invited Professor Raphael Sonnenshein, Director of the Pat Brown Center of California Politics at CSU Los Angeles, and Professor Jodi Balma, Department of Political Science at Fullerton College to talk about Orange County and Los Angeles County politics heading into the 2022 Midterm Elections. Pi Sigma Alpha collaborated with Professor Dr. Scott Spitzer plan the event to educate students on the lesser known state and local-level races and ballot measures while boosting youth voter turnout. The event was hosted by Pi Sigma Alpha Secretary-Treasurer Jalen Ward and panels were moderated by Professor of Political Science Stephen Stambough. The event was held 7:00 - 8:30 P.M. in the Titan (CSUF) Student Union Portola Pavilion. 
 

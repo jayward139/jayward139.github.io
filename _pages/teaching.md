@@ -29,7 +29,7 @@ I emphasize active learning, accessibility in instruction, media literacy, and c
 
 - Assisted in course content delivery, discussion facilitation, student support, and grading in lower- and upper-division political science courses.
 - Led review sessions and supported students in understanding core concepts in California Policy, Media & Politics, Climate Change Politics, Constitutional Politics, and Research Methods.
-- Create engaging course content for undergraduate students in the PA Responsible for exam preparation, writing workshops, and grading for a class of 120+ major-track students
+- Responsible for exam preparation, writing workshops, and grading for a class of 120+ major-track students
 - Developed an Excel-based grading method that automated student roster management, tracked non-submissions, and integrated participation scoring with Canvas SpeedGrader through CSV import/export
 
 ---
