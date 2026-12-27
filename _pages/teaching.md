@@ -8,7 +8,7 @@ author_profile: true
 
 My teaching interests include political behavior, race and representation, political communication, misinformation and agnotology, and CSS. As a political scientist trained in both quantitative research and applied pedagogy, I aim to help students develop analytical skills while remaining attentive to questions of power, identity, and political knowledge.
 
-I emphasize active learning, accessibility in instruction, media literacy, and connecting course material to lived political experiences. I will be teaching advocacy training classes to graduate students at UC Davis as the Legislative Affairs Director. My pedagogical approach is grounded in civic empowerment and critical inquiry.
+I emphasize active learning, accessibility in instruction, media literacy, and connecting course material to lived political experiences. I have taught, and continue to teach, advocacy training sessions for the UC Davis Graduate Student Association. My pedagogical approach is grounded in civic empowerment and critical inquiry.
 
 ---
 
