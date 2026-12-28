@@ -4,71 +4,48 @@ permalink: /teaching/
 author_profile: true
 ---
 
-## Teaching Overview
+I teach to demystify political systems for students who have been kept at a distance from them. I'm a double transfer student myself, from community college to the CSU to the UC, and that path shapes how I run a classroom.
 
-My teaching interests include political behavior, race and representation, political communication, misinformation and agnotology, and CSS. As a political scientist trained in both quantitative research and applied pedagogy, I aim to help students develop analytical skills while remaining attentive to questions of power, identity, and political knowledge.
+My teaching interests include political behavior, race and representation, political communication, misinformation and agnotology, and computational social science. Outside the classroom, I have taught, and continue to teach, advocacy training sessions for the UC Davis Graduate Student Association.
 
-I emphasize active learning, accessibility in instruction, media literacy, and connecting course material to lived political experiences. I have taught, and continue to teach, advocacy training sessions for the UC Davis Graduate Student Association. My pedagogical approach is grounded in civic empowerment and critical inquiry.
+## How I Teach
 
----
+- **Critical knowledge formation:** students don't just acquire information. They examine how political "knowledge" is produced, manipulated, and contested.
+- **Applied learning and democratic engagement:** elections, misinformation, media ecosystems, and representation debates are course material, not side notes.
+- **Inclusive and accessible pedagogy:** students from every academic and social background get room to engage, question, and connect theory to their own lives.
 
 ## Teaching Experience
 
-### University of California Center Sacramento  
-**Graduate Teaching Assistant** (2025–present)
+### UC Center Sacramento
+**Teaching Assistant, 2025–present**
 
-*POL 195, POL 196E*
+I teach research methods and policy writing to undergraduates interning in and around the State Capitol, and have mentored more than 200 students through their own research projects.
 
-- Lectured, graded, and advised a cohort of 35 undergraduate students on policy research and public service professionalization
-- Courses Taught: POL 195: Policy Analysis in California (Lead TA); POL 196E: Research Methods (TA)
+- POL 195: Policy Analysis in California (Lead TA, Summer 2025)
+- POL 196E: Research Methods
 
-### University of California, Davis  
-**Graduate Teaching Assistant** (2023–present)
+### University of California, Davis
+**Teaching Assistant, 2023–present**
 
-*POL 007V, POL 011C, POL 012B, POL 151*
+I lead review sessions, run writing workshops, prepare exams, and grade for classes of 120+ students. I also built an Excel-based grading system that automates rosters, tracks missing work, and syncs participation scores with Canvas.
 
-- Assisted in course content delivery, discussion facilitation, student support, and grading in lower- and upper-division political science courses.
-- Led review sessions and supported students in understanding core concepts in California Policy, Media & Politics, Climate Change Politics, Constitutional Politics, and Research Methods.
-- Responsible for exam preparation, writing workshops, and grading for a class of 120+ major-track students
-- Developed an Excel-based grading method that automated student roster management, tracked non-submissions, and integrated participation scoring with Canvas SpeedGrader through CSV import/export
-
----
+- POL 007V: Introduction to Law & Politics
+- POL 011C: Politics & Film
+- POL 011DV: Political Persuasion
+- POL 012B: Climate Change & Politics
+- POL 109: Public Policy & the Governmental Process
+- POL 151: Constitutional Politics of the First Amendment & the Right to Privacy
 
 ### California State University, Fullerton
-**Graduate Student Assistant** (2021-2023)
+**Graduate Student Assistant, 2021–2023**
 
-*POSC 100 – American Government (2021–2022)*
+I supported and lectured in three sections of POSC 100: American Government. I also advised undergraduates across the nine degree programs in the Division of Politics, Administration, and Justice.
 
-Supported delivery and lectured on:  
-- California 2021 Recall Election  
-- Policy diffusion in Civil Rights era  
-- Supreme Court confirmation processes  
-- History of party systems and campaigning  
+## Guest Lectures
 
----
+- **Writing a Literature Review for California Policy Research**, Dr. Jordan Kujala (UC Center Sacramento, quarterly since Summer 2025)
+- **Party History & Electoral Systems**, Dr. Meriem Doucette (CSUF, Fall 2022)
+- **The 2021 California Recall Election; Party Systems & Campaigning**, Dr. Robert Castro (CSUF, Fall 2021 and Spring 2022)
+- **Policy Diffusion during the Civil Rights Movement**, Dr. Brian Lovato (CSUF, Fall 2021)
 
-## Guest Lectures Delivered:
-
-- Dr. Jordan Kujala | Writing a Literature Review for CA Policy Research | Quarterly since Summer 2025 (UCCS) |
-- Dr. Robert Castro | 2021 CA Recall Election; Party Systems & Campaigning | Fall 2021; Spring 2022 (CSUF) |
-- Dr. Brian Lovato | Policy Diffusion during the Civil Rights Movement | Fall 2021 (CSUF) |
-- Dr. Meriem Doucette | Party History & Electoral Systems | Fall 2022 (CSUF) |
-
-Lectured Topics: [CA 2021 Recall Election](https://www.youtube.com/watch?v=umWwQk7qF3c), [CA Recall Election Debrief](https://www.youtube.com/watch?v=SN-1HM5ZtDY), Financial Incentive within Interest Groups & Parties, [History of American Parties](https://www.youtube.com/watch?v=OBISUoyAdbg), [Elections & Campaigning](https://www.youtube.com/watch?v=xLbjlboO5VI), [Confirmation Process of a SCOTUS Nominee](https://www.youtube.com/watch?v=mdm86XiE_a4), and De Facto and De Jure Policy Diffusion during the Civil Rights Movement
-
----
-
-## Pedagogical Commitments
-
-My teaching philosophy centers on three core commitments:
-
-1. **Critical Knowledge Formation** – Encouraging students not only to acquire information, but to examine how political “knowledge” is produced, manipulated, and contested.
-2. **Applied Learning and Democratic Engagement** – Integrating contemporary political phenomena such as elections, misinformation, media ecosystems, and representation debates.
-3. **Inclusive and Accessible Pedagogy** – Creating space for students from diverse academic and social backgrounds to engage, question, and connect theory to identity and lived experience.
-
----
-
-## Mentoring & Engagement
-
-- Advisor and peer mentor to first-generation and transfer students transitioning into political science.
-- Active supporter of student learning through advocacy for equitable access to academic resources at the systemwide level.
+You can watch several of my recorded lectures on the [Media page](/media/#past-lectures).
